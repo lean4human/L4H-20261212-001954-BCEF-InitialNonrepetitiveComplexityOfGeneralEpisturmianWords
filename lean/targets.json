@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-001954-BCEF-InitialNonrepetitiveComplexityOfGeneralEpisturmianWords",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Characterize the initial nonrepetitive complexity of every aperiodic episturmian word $t$ over a finite alphabet $A$, for each positive integer $n$. For zero-based indices, write $F_i=t_i t_{i+1}\\cdots t_{i+n-1}$ for the length-$n$ factor at position $i$. The value $\\operatorname{inrc}(t,n)$ is the first position $m$ at which $F_m$ repeats an earlier factor. In other words,\n$$\n\\operatorname{inrc}(t,n)=m \\quad\\Longleftrightarrow\\quad\n\\bigl(\\forall\\,0\\le i<j<m,\\ F_i\\ne F_j\\bigr)\n\\ \\text{and}\\ \n\\bigl(\\exists\\,0\\le i<m,\\ F_i=F_m\\bigr).\n$$\n\nGive an explicit formula or structural case distinction that determines this value from the directive word and intercept data of $t$, and prove its correctness across the full class. The Lean target represents the characterization by a uniform rule on finite prefixes of the directive letters and the corresponding desubstitution bits, together with the length $n$ and the alphabet size. A rule may request a longer prefix. For each valid input word and each positive length it must give a value on some finite prefix, and every value it gives must satisfy the displayed criterion. The mathematical solution should supply the rule and derive its cases from the directive and intercept data.",
+          "title": "Initial nonrepetitive complexity of general episturmian words",
+          "value": "A uniform description of the first repeated factor position would give the initial nonrepetitive complexity at each length throughout the episturmian class. Proposition Six dot One then gives a way to determine the Diophantine exponent from those values."
+        },
+        "zh": {
+          "statement": "刻画有限字母表 $A$ 上每个非最终周期上斯图姆词 $t$ 的初始非重复复杂度，覆盖每个正整数长度 $n$。采用从零开始的下标，记从位置 $i$ 开始的长度为 $n$ 的因子为 $F_i=t_i t_{i+1}\\cdots t_{i+n-1}$。$\\operatorname{inrc}(t,n)$ 等于首次出现重复的位置 $m$，即位置 $m$ 的因子与此前某个因子相同。准确地说，\n$$\n\\operatorname{inrc}(t,n)=m \\quad\\Longleftrightarrow\\quad\n\\bigl(\\forall\\,0\\le i<j<m,\\ F_i\\ne F_j\\bigr)\n\\;\\land\\;\n\\bigl(\\exists\\,0\\le i<m,\\ F_i=F_m\\bigr).\n$$\n\n请根据 $t$ 的指令词和截距数据给出确定该值的显式公式或结构性分情形刻画，并证明其对全部非最终周期上斯图姆词适用。Lean 目标用一条统一规则表示该刻画。规则读取指令字母与相应逐字母解代换位的有限前缀、因子长度 $n$ 和字母表大小，并可要求更长的前缀。对每个符合条件的词和每个正长度，规则须在某个有限前缀上给出值，且给出的每个值都须满足上述判据。解答应给出具体规则，并从指令词和截距数据推导各情形。",
+          "title": "一般上斯图姆词的初始非重复复杂度",
+          "value": "统一刻画因子首次重复的位置，可确定所有非最终周期上斯图姆词在各长度的初始非重复复杂度。随后可用命题六点一由这些值确定丢番图指数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Jarkko Peltomäki"
+        ],
+        "locator": "Section Eight, Problem Eight dot One, page forty-five",
+        "path": "README.md",
+        "prior_credit": "Jarkko Peltomäki poses the general problem in Section Eight and proves the regular case in Theorem Five dot Ten. The paragraph before that theorem credits the standard-word case to Medková, Pelantová and Vandomme.",
+        "revision": "92b4b76d1c8227c8ee398a03c37bb8d33cdf8acf",
+        "sha256": "531d71a8b628c9b1b7e7a2d90198b3e19349f921808bd9ea0bdd9650f2801241"
+      },
+      "state": "preparing",
+      "target_digest": "f816f7612a61e8da6d7f5bcdb5268e2e6ba43cb6cc6e329b5494fb774e262737"
+    }
+  }
 }
